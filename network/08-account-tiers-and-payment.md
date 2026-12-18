@@ -89,11 +89,10 @@ In mainland China, after you click "Confirm payment", the page first shows "Ente
 - Credits can also renew by the month (counted as 30 days) or by the year (counted as 365 days), but credits get no discount.
 - Who it suits: people who use it only ten or so days a month, or who need only a few days before going back to China. If you use it every day, a monthly subscription is better value; on the Basic plan, if you use more than 14 days a month you should subscribe monthly.
 
-## Free trial, invitation reward and service included with a router
+## Free trial and invitation reward
 
 - Trial: claim it on the home page after registering, no credit card needed; a trial code is sent to your email, and you enter the 6-digit code to activate; once per account; 30 minutes, and the trial cannot use a router.
 - Invitation: after a friend registers through your referral link and completes their first payment, you and your friend each get 15 credits, added straight to your credit balance, the same on every plan, with no limit on the number of people. The Basic plan uses 1 credit a day, so 15 credits is about 15 days on Basic, and you can use them to renew by the day.
-- The service included with a router purchase (2-year models) is converted in inverse proportion to price, so the value is the same whichever plan you are on: Basic 2 years, Standard 12 months, Pro 6 months, Elite 3 months, Enterprise 1 month; Ultimate gets no extra service.
 
 ## After expiry
 
