@@ -2,7 +2,7 @@
 
 > Website version (longer): https://www.leotun.com/guides/router?utm_source=github&utm_content=router-07
 
-The router approach solves the problem of "too many devices, and some cannot install a client": the VPN is set up once on the router, and the TV, game console, smart speaker and the elderly family member's phone all go through it automatically, with nothing to install. All it takes is a router that can be flashed and ten minutes of flashing. **All six paid plans can use a router, binding 1 to 6 depending on the plan.**
+The router approach solves the problem of "too many devices, and some cannot install a client": the VPN is set up once on the router, and the TV, game console, smart speaker and the elderly family member's phone all go through it automatically, with nothing to install. All it takes is a router that can be flashed and ten minutes of flashing. **All four paid plans can use a router, binding 1 to 4 depending on the plan.**
 
 ## When to use one and when not to
 
@@ -61,11 +61,11 @@ When not to choose it: for a portable unit with two wired ports, the GL-AXT1800;
 
 ## FAQ
 
-**Does the router count as one device?** Each router takes up one slot on the account (by plan: Basic 2, Standard 4, Pro 8, Elite 16, Enterprise 32, Ultimate 64 devices online at the same time), and the devices behind it are not counted separately.
+**Does the router count as one device?** Each router takes up one slot on the account (by plan: Personal 2, Family 4, Enterprise 8, Ultimate 16 devices online at the same time), and the devices behind it are not counted separately.
 
 **Can it be used to watch video from China while abroad?** Yes, choose the China region for the line. The router brings the whole local network into the VPN, and the devices' IPv6 and DNS cannot reach the outside, so "copyright restriction" messages appear less often than when a phone connects on its own. See [06](06-unlock-chinese-video-with-router.md).
 
 **Does the firmware have a backdoor?** It is compiled from OpenWrt, with only the component that connects to the VPN and the split routing rules added; the VPN records only connection duration and total traffic for billing, and does not record what you visit.
 
 ---
-Compiled by the [LeoTun](https://www.leotun.com?utm_source=github&utm_content=router-07) team · Questions? See the [contact page](https://www.leotun.com/contact?utm_source=github&utm_content=router-07) (groups, email and support are all listed there) · Sign up for a 30-minute free trial; invite a friend who pays and you each get 15 credits (about 15 Basic-plan days), valid long-term
+Compiled by the [LeoTun](https://www.leotun.com?utm_source=github&utm_content=router-07) team · Questions? See the [contact page](https://www.leotun.com/contact?utm_source=github&utm_content=router-07) (groups, email and support are all listed there) · Sign up for a 30-minute free trial; invite a friend who pays and you each get 15 credits (about 15 Personal-plan days), valid long-term
